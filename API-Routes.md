@@ -14,9 +14,9 @@
 
 | HTTP Verb | Route                      | Function                                  |
 | :-------- | :------------------------- | :---------------------------------------- |
-| GET       | `/api/clients/<user_id>`   | Get all clients for an authenticated user |
+| GET       | `/api/clients`   | Get all clients for an authenticated user |
 | GET       | `/api/clients/<client_id>` | Get a specific client                     |
-| POST      | `/api/clients/`            | Create a client                           |
+| POST      | `/api/clients`            | Create a client                           |
 | PUT       | `/api/clients/<client_id>` | Edit a client's information               |
 | DELETE    | `/api/clients/<client_id>` | Delete a specific client                  |
 
@@ -24,26 +24,16 @@
 
 | HTTP Verb | Route                     | Function                                        |
 | :-------- | :------------------------ | :---------------------------------------------- |
-| GET       | `/api/repair/<user_id>`   | Get all repair events for an authenticated user |
-| GET       | `/api/repair/<client_id>` | Get all repair events for a specific client     |
-| POST      | `/api/repair/`            | Create a repair event                           |
-| PUT       | `/api/repair/<repair_id>` | Edit a repair event's information               |
-| DELETE    | `/api/repair/<repair_id>` | Delete a specific repair event                  |
+| GET       | `/api/repairs`   | Get all repair events for an authenticated user |
+| GET       | `/api/repairs/<client_id>` | Get all repair events for a specific client     |
+| POST      | `/api/repairs/`            | Create a repair event                           |
+| PUT       | `/api/repairs/<repair_id>` | Edit a repair event's information               |
+| DELETE    | `/api/repairs/<repair_id>` | Delete a specific repair event                  |
 
 ##### Task API
 
 | HTTP Verb | Route                   | Function                            |
 | :-------- | :---------------------- | :---------------------------------- |
-| GET       | `/api/task/<repair_id>` | Get all tasks for a specific repair |
 | POST      | `/api/task/<repair_id>` | Create a task for a repair          |
 | PUT       | `/api/task/<task_id>`   | Edit a task's information           |
 | DELETE    | `/api/task/<task_id>`   | Delete a specific task              |
-
-##### Equipment API
-
-| HTTP Verb | Route                           | Function                                |
-| :-------- | :------------------------------ | :-------------------------------------- |
-| GET       | `/api/equipment/<client_id>`    | Get all equipment for a specific client |
-| POST      | `/api/equipment/<client_id>`    | Create equipment for a client           |
-| PUT       | `/api/equipment/<equipment_id>` | Edit client equipment information       |
-| DELETE    | `/api/equipment/<equipment_id>` | Delete a specific equipment event       |
