@@ -1,1 +1,1 @@
-<img src="./database_schema.png"/>
+![schema](https://github.com/memg92/poolsight/tree/main/database_schema.png)
