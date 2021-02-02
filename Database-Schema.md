@@ -1,1 +1,1 @@
-![schema](react-app/src/assets/database_schema.png)
+![schema](./react-app/src/assets/database_schema.png)
