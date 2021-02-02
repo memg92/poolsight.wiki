@@ -1,1 +1,1 @@
-![schema](https://github.com/memg92/poolsight/tree/main/database_schema.png)
+![schema](react-app/src/assets/database_schema.png)
