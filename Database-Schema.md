@@ -1,0 +1,1 @@
+<img src="./database_schema.png"/>
