@@ -1,1 +1,1 @@
-![schema](assets/database_schema.png)
+![schema](/assets/database_schema.png)
