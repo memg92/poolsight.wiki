@@ -1,1 +1,1 @@
-![schema](/assets/database_schema.png)
+![schema](https://github.com/memg92/poolsight/blob/main/assets/database_schema.png)
