@@ -7,3 +7,6 @@ API routes that serves backend data to the platform's frontend
 
 ## [Frontend Routes](./Frontend-Routes)
 Frontend routes set up using React Router, rendering relevant content as the user navigates the platform
+
+## [Database Schema](./Database-Schema)
+Database schema, including table relationships
