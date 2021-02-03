@@ -105,5 +105,7 @@ Table used to track pool repair tasks, allowing the user to mark as complete as 
 * Relationship: Task ***has one*** repair
 
 ---
+
 Equipment schema to be finalized soon
+
 ---
